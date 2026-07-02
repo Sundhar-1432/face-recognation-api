@@ -10,7 +10,10 @@ SECRET_KEY = 'django-insecure-t891s&g29e%fqphenay94u0j_%c)al(b5053#(ok06)weomtr%
 
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "https://face-recognation-api.onrender.com",
+    "*"
+]
 
 INSTALLED_APPS = [
     'django.contrib.admin',
